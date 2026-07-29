@@ -1,0 +1,3 @@
+pip install --only-binary=:all: -r requirements.txt
+
+https://claude.ai/chat/dab4cbb6-5f5c-4477-a233-57475e3d1f89
