@@ -1,0 +1,38 @@
+Using the reference zip generate the downloadable code package for below problem statement
+
+PROBLEM STATEMENT
+IT service providers must monitor Service Level Agreements (SLAs) to ensure contractual obligations are met. Manual tracking of SLA metrics such as uptime, response times, and resolution times is error-prone and often delayed. Violations can lead to penalties and customer dissatisfaction. Existing monitoring tools generate raw data but lack AI-driven analysis and proactive alerting for potential SLA breaches. The volume of service tickets and metrics is high, complicating manual oversight. There is a need for an AI-powered system that continuously monitors SLA metrics, predicts potential breaches, and alerts managers via an interactive dashboard.
+Data Considerations
+- Service ticket data with timestamps and status
+- Monitoring metrics such as uptime and response times
+- Historical SLA compliance records
+- API access to ITSM and monitoring systems
+- Moderate to high data volume
+- Requires data cleaning and aggregation
+- Privacy adherence for operational data
+- Synthetic SLA datasets can be created for modeling
+- Consider using synthetic or anonymized data where appropriate
+- Ensure data quality and relevance to the problem context
+SOLUTION EXPECTATIONS
+An interactive dashboard showing real-time SLA compliance status, predicted breach alerts with confidence scores, and trend visualizations.
+Features include:
+- Integration with ITSM and monitoring APIs
+- Alert management
+- Notification setup
+Success metrics include:
+- 85% prediction accuracy
+- 30% reduction in breaches
+Prototype demonstrates data ingestion, AI prediction, and user alerting workflows. Feel free to explore creative solutions that align with the problem context and objectives.
+
+Available Models for Solution:
+• azure/genailab-maas-gpt-35-turbo 
+• azure/genailab-maas-gpt-4o 
+• azure/genailab-maas-gpt-4o-mini 
+• azure/genailab-maas-text-embedding-3-large 
+• azure/genailab-maas-whisper 
+• azure_ai/genailab-maas-DeepSeek-R1 
+• azure_ai/genailab-maas-Llama-3.2-90B-Vision-Instruct 
+• azure_ai/genailab-maas-Llama-3.3-70B-Instruct 
+• azure_ai/genailab-maas-Llama-4-Maverick-17B-128E-Instruct-FP8 
+• azure_ai/genailab-maas-Phi-3.5-vision-instruct 
+• azure_ai/genailab-maas-Phi-4-reasoning

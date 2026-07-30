@@ -1,0 +1,120 @@
+Q1. Explain your project
+
+Q2. Why did you choose an Agent instead of a normal chatbot?
+Ans.We chose an AI Agent because enterprise problems require reasoning and action, not just text generation. An agent can use tools, retrieve live information, and make decisions before responding, making it more accurate and reliable than a standard chatbot.
+
+Q3. What makes your solution Agentic AI?
+
+Answer : Because the LLM doesn't directly answer.Instead it understands intent,decides which tools are required,calls tools,observes outputs,reasons again,produces final answer .This reasoning loop is Agentic AI.
+
+Q4.Why use an LLM?
+
+Ans: Because LLMs understand natural language and generate human-like responses.Traditional chatbots rely on rules.LLMs understand context.
+
+Q7. What is RAG?
+
+Retrieval Augmented Generation.Instead of relying only on the LLM's knowledge,the model retrieves relevant enterprise documents and uses them while generating answers.
+
+Q8.: Explain the RAG Flow
+
+Answer:
+
+"RAG stands for Retrieval-Augmented Generation. First, all the documents are split into smaller chunks. Each chunk is converted into embeddings (numerical vectors) and stored in a vector database.
+
+When a user asks a question, the question is also converted into an embedding. The vector database compares it with the stored embeddings and retrieves the most relevant document chunks.
+
+These relevant chunks are then sent to the LLM along with the user's question. The LLM uses this context to generate an accurate, grounded answer instead of relying only on its own knowledge. This helps reduce hallucinations and ensures the response is based on the latest documents."
+
+Q10. Why chunk documents?
+
+Ans. LLMs have context limits.Large PDFs must be divided into meaningful chunks for better retrieval.
+
+Q11. What chunk size is ideal?
+
+There is no universal answer.Usually:300–700 tokens with 50–100 token overlap
+
+Q12. Why overlap?
+
+To preserve context across chunk boundaries.
+
+Q13. What are embeddings?
+
+Numerical vector representations of text that capture semantic meaning.
+
+Q14. Why embeddings instead of keyword search?
+
+Embeddings capture meaning.Example:"Vacation" and "Holiday" produce similar vectors. Keyword search cannot understand this.
+
+Q15. Which embedding model did you use?
+
+Mention the model used in your project (for example, Azure Text Embedding 3 Large).It Explain that better embedding models improve retrieval accuracy.
+
+Q16. Why ChromaDB?
+
+Because it is lightweight ,open-source,easy to integrate,good for hackathons
+
+Q17. Can you replace Chroma with Pinecone?
+
+Yes.Only the vector store changes.The agent architecture remains unchanged.
+
+Q18. Why LangChain?
+
+"We chose LangChain because it simplifies building LLM-based applications. Instead of writing everything from scratch, LangChain provides ready-made components for prompt templates, document loading, embeddings, vector database integration, tool calling, memory, and agents. This allowed us to build our Agentic AI solution faster, with cleaner and more modular code.
+
+Q19. What are Tools?
+
+Python functions the LLM can call.
+
+Examples:Search FAQ,Retrieve tickets,Check system status,Search RAG
+
+Q20. Why did you choose LangGraph instead of LangChain Agents?
+LangGraph is preferred over LangChain Agents because it provides state management, workflow control, branching, retries, and checkpoints, making it more reliable and scalable for enterprise AI applications.
+
+Q21. Why Graph instead of Sequential Chain?
+
+Ans: Graphs support loops,conditional execution,parallel nodes,branching thats why we use graph 
+
+Q25. What is MCP?
+
+Ans: Model Context Protocol.-A standard protocol allowing AI models to communicate with external tools.
+
+Q26. Why did you choose MCP (Model Context Protocol)?
+Ans :"MCP standardizes communication between AI models and external tools, making integrations reusable, scalable, and easier to maintain than building custom APIs for each application."
+
+Q27. What is the difference between MCP and REST API?
+
+Answer 
+
+"REST API is a communication method where an application directly sends requests to a server to perform specific operations. In contrast, MCP (Model Context Protocol) is designed specifically for AI systems. It provides a standardized way for an LLM to discover and interact with external tools, APIs, databases, and services without needing custom integrations for each one. While REST is a general-purpose communication protocol, MCP is an AI-focused protocol that makes tool integration more consistent, reusable, and scalable."
+
+Q28. Why Guardrails?
+
+To preventprompt injection,hallucinations,harmful outputs,PII leakage.
+
+Q29.Types of Guardrails?
+
+Input,Output,Retrieval,Policy,Security
+
+Q30.How do Input Guardrails work?
+
+Validate prompt injection,SQL injection,abusive content,secrets,before reaching the LLM.
+
+Q31. Output Guardrails?
+
+Validate schema,formatting,policy,hallucination checks
+
+Q32. What is Multimodal AI?
+
+Multimodal AI can understand and process different types of data—such as text, images, audio, videos, and PDFs—to provide more intelligent and context-aware responses.
+
+Q33.OCR vs Vision Model?
+
+OCR:Extracts text.Vision LLM:Understands the image.
+
+Q40. How do you evaluate an AI system?
+We evaluate AI using metrics such as accuracy, precision, recall, F1-score, latency, hallucination rate, and user satisfaction to ensure the system is accurate, fast, reliable, and useful.
+
+Q41. How do you detect hallucinations?
+
+We detect hallucinations by verifying whether the AI's response is supported by the retrieved documents. If it isn't, the response is rejected or regenerated using the correct context.
+
