@@ -1,0 +1,35 @@
+Inventory status / lookup
+"Search the catalog for Compressor Unit SKUs."
+"What's the current stock level for SKU-00001?"
+"Which warehouse holds the most Fridge inventory?"
+
+
+"List all Thermostat Control SKUs and their unit costs."
+Reorder recommendations (802 of your 2,500 SKUs are already below reorder point — good stress test)
+"Should we reorder SKU-00001? Stock is only 54 units against a 169-unit reorder point."
+"Give me reorder recommendations for every Evaporator Coil SKU below its reorder point."
+"What's the EOQ for the Door Gasket Seal, and does it respect the supplier's minimum order quantity?"
+Stockout risk / predictive alerts
+"Scan the catalog for high-risk stockout alerts."
+"What's the stockout risk on the Defrost Heater?"
+"Which component type — Compressor, Evaporator, Condenser, or Refrigerant Charge — has the most SKUs at risk?"
+Excess / slow-moving stock
+"Do we have excess inventory in any Ice Maker Assembly SKUs?"
+
+
+"Where is the most working capital tied up right now?"
+Demand forecasting
+"Forecast demand for the Compressor Relay Overload over the next 8 weeks."
+"Is Fridge Shelf Rack demand trending up or down?"
+Scenario planning
+"What if demand for Compressor Units spikes 40% ahead of summer?"
+"What if our Refrigerant Charge supplier is delayed 3 weeks?"
+Suppliers (41 of your 150 suppliers are below 85% OTIF — real ones to test with)
+"What's the OTIF reliability and lead time for SUP-004 (Silverline Enterprises)?" — sits at 82.3%
+"List every supplier below 85% OTIF reliability."
+"Which SKUs would be exposed if SUP-008 (Meridian Components Ltd, 83.3% OTIF) had a delay?"
+Production schedule
+"RUN-0003 needs SKU-01909 for Fridge production on 2026-08-07 — do we have enough stock, or is a reorder needed first?"
+Bonus — root-cause (routes to the reasoning model)
+"Why does SKU-00001 keep flagging as high risk?"
+
