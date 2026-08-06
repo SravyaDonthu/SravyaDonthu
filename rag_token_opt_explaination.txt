@@ -1,0 +1,20 @@
+Point 1: RAG pattern — Agentic RAG
+
+I chose Agentic RAG over multimodal RAG or multi-hop RAG specifically, and here's the reasoning:
+
+Multimodal RAG was already true structurally — your policy handbook text and OCR/vision-extracted text from scanned documents already land in the same searchable index. Calling that "the" chosen pattern would've undersold the real gap.
+Multi-hop RAG (chaining multiple retrieval steps to combine facts scattered across many documents) is built for a large document corpus. Your knowledge base is one policy handbook plus occasional uploads — there's rarely a question that genuinely needs 3 different documents stitched together. Adding multi-hop complexity here would cost more than it'd buy.
+Agentic RAG fit best because your specialists already decide whether to retrieve at all (most questions never touch RAG). What was missing was the other half — checking retrieval quality, not just returning k chunks regardless of relevance. So I added: a relevance threshold (chunks below 0.35 score are treated as not genuinely relevant), and one bounded retry — if nothing clears the bar, the tool automatically rewrites the query more broadly and tries once more, using the fast model for that rewrite. If it still finds nothing, it says so plainly instead of handing the agent weak matches to present as policy.
+Point 2: Token optimization — conversation summarization as the centerpiece
+
+Exactly as you described: last 5 turns kept raw, everything older folded into a running summary. The one design decision worth explaining is how — I built it to summarize incrementally, not by re-summarizing the whole growing conversation every turn (that approach gets more expensive the longer you chat, which defeats the point). Each turn only processes the one turn that just aged out of the 5-turn window. I tested this across a simulated 8-turn conversation and confirmed exactly one turn folds in per step, and the cost stays flat regardless of how long the conversation runs.
+
+I also added: caching (RAG search results cached 10 minutes — skips both the embedding call and the search for repeated questions), and a light prompt optimization pass (removed a duplicated instruction from 3 of the 4 specialist prompts). Chunking, top-k=4, and model routing were already correctly in place — I noted that rather than re-doing them.
+
+One thing I deliberately did not do: full response caching. Your numbers change hourly (stock levels, feedback adjustments) — caching a final answer risks serving a stale reorder recommendation confidently. I only cached the RAG search layer, since policy text changes rarely, unlike operational numbers.
+
+Full write-up with the comparison table is in docs/RAG_AND_TOKEN_OPTIMIZATION.md inside the zip.
+
+
+
+
