@@ -1,0 +1,30 @@
+Conversational Multi-Agent System for Retail Customer Experience Personalization
+PROBLEM STATEMENT
+
+Retailers face intense competition to provide personalized customer experiences across digital and physical channels. Current personalization efforts are often fragmented, relying on static segmentation and limited contextual understanding, resulting in generic offers and low engagement. Customers expect seamless, context-aware interactions that understand their preferences, purchase history, and real-time behavior. Achieving this requires integrating data from CRM systems, e-commerce platforms, social media, and in-store sensors. Retailers also struggle to coordinate between marketing, sales, and support teams to deliver consistent messaging. Without advanced AI-driven personalization, retailers suffer from reduced customer loyalty, lower sales conversion rates, and missed cross-sell opportunities.
+
+Data Considerations
+Customer profile and purchase history data from CRM.
+Product catalog and inventory data from e-commerce APIs.
+Social media posts and sentiment scores from public APIs.
+In-store sensor data (e.g., foot traffic) where available.
+Data volume varies from real-time interaction logs to periodic batch updates.
+Data privacy compliance including CCPA and GDPR.
+Preprocessing includes entity resolution, sentiment analysis, and context tagging.
+Synthetic conversational datasets for training multi-turn dialogues.
+
+Note: Consider using synthetic or anonymized data where appropriate. Ensure data quality and relevance to the problem context.
+
+SOLUTION EXPECTATIONS
+
+A polished web application combining multi-agent conversational AI that interacts with customers to provide tailored recommendations and promotions, backed by real-time data integration from CRM, e-commerce, and social media sentiment APIs.
+
+Marketing users access dashboards with campaign analytics and customer engagement metrics. The system supports adaptive dialogue flows and context retention. Success metrics include recommendation relevance, engagement rates, and churn reduction.
+
+The prototype demonstrates:
+
+Seamless multi-source integration
+Personalized conversational UX
+Actionable insights for marketing teams
+
+Feel free to explore creative solutions that align with the problem context and objectives.
