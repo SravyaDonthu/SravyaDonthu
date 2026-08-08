@@ -1,0 +1,120 @@
+https://claude.ai/chat/cf8be5a4-57ff-4685-8e61-98cddcfc5662
+
+pip install --only-binary=:all: -r requirements.txt
+
+https://claude.ai/chat/dab4cbb6-5f5c-4477-a233-57475e3d1f89
+https://gamma.app/docs/Inventory-Optimizer-yt6e9p55hzvdam7?mode=doc
+https://gamma.app/docs/Inventory-Optimizer-kneaps3ycwymiu1?mode=doc
+https://gamma.app/docs/Inventory-Optimizer-kneaps3ycwymiu1?mode=doc
+
+
+
+{
+  "permissions": {
+    "allow": [
+      "Bash(../.venv/Scripts/python.exe -c ' *)"
+    ]
+  }
+}
+
+
+api key latest --- sk-vQyrFucvsRbOFu9SvwMNdg
+
+
+GENAILAB_API_KEY=sk-vQyrFucvsRbOFu9SvwMNdg
+https://genailab.tcs.in
+
+
+import httpx  
+client = httpx.Client(verify=False) 
+llm = ChatOpenAI( 
+base_url="https://genailab.tcs.in", 
+model = "azure_ai/genailab-maas-DeepSeek-R1", 
+api_key="", 
+http_client = client 
+) 
+
+there are four data sources in the problem statement,
+1)crm 2) e commerce apis 3)social media public apis 4)in store sensor data 
+
+so using MCP , how can we periodically get this data and update the rag and SQLite db , scheduling periodicity as one hour
+
+
+# from your project root
+del data\retail_cx.db
+rmdir /s /q vectordb
+
+Remove-Item -Recurse -Force vectordb
+
+python data/generate_synthetic_data.py
+python rag/vectordb.py
+python -c "from engine.segmentation import compute_rfm_and_personas as f; f()"
+python -c "from engine.sentiment_engine import refresh_customer_sentiment_30d as f; f()"
+python -c "from engine.churn_engine import compute_churn_scores as f; f()"
+streamlit run app.py
+
+
+
+
+2) currently data is split accross, the beauty ,apparel, electrnoics and home, but some how the products are not so readable to me, so pls condier below things
+regenerate the data, currently I have only 400 customers make it 5000, and in inventory only 78 products distinct products,make that to 4000 prodcuts(1000 products under each of the below fields, and in it the subcategories should be randomized, and have 1000 more products, randomized at the category level (beauty,apparel, electronics, home), so overall products 5000
+
+
+ beauty , -- moisturizer, lipstic, foundation, mascara, blush etc.. , perfumes
+
+apparel -- watches, shoes, shirts, pants, denims, jeans, jogger, night wear, skirts, frocks ...
+
+electronics (ear buds, headset),  -- ear buds, earphones, phone, laptops etc..
+
+Home (decor items,kitchen items) -- remove the decor item entirely, u can have kitchen items(pan,spoons, cearmic sets, coffe mugs, nonstick kadai), bed, mattress etc...
+
+=========================================
+I want to update the following
+1) Create a password button to give the password, and give a sign up option also. Maintain 4 customer users and 1 Admin user
+2) Change the data set to the following and update all the scripts to populate this kind of data. 
+ currently data is split across, the beauty ,apparel, electronics and home, but some how the products are not so readable to me, so pls consder below things
+regenerate the data, currently I have only 400 customers make it 5000, and in inventory only 78 products distinct products,make that to 4000 products(1000 products under each of the below fields, and in it the subcategories should be randomized, and have 1000 more products, randomized at the category level (beauty,apparel, electronics, home), so overall products 5000
+
+ beauty , -- moisturizer, lipstick, foundation, mascara, blush etc.. , perfumes
+
+apparel -- watches, shoes, shirts, pants, denims, jeans, jogger, night wear, skirts, frocks ...
+
+electronics (ear buds, headset),  -- ear buds, earphones, phone, laptops etc..
+
+Home (decor items,kitchen items) -- remove the decor item entirely, u can have kitchen items(pan,spoons, cearmic sets, coffe mugs, nonstick kadai), bed, mattress etc...
+
+
+
+give commands to drop the tables and rag db
+3) The feedback should have a five star rating and a comment box. This should be logged in db for audit purpose. And future recomemndations for that user can consider this feedback also along with all other factors. 
+
+-------------------------------------------------------------------
+
+# stop the scheduler if it's running (Ctrl+C)
+Remove-Item data\retail_cx.db
+Remove-Item -Recurse -Force vectordb
+
+python data/generate_synthetic_data.py
+python rag/vectordb.py
+
+
+CUST-DEMO01
+
+
+
+$env:PEXELS_API_KEY="CfXhSv7v9dVLta0jTrRi65ZXQoqL0yccilvTLOFfJgWMogTz234qfd9m"   
+
+
+python -c "import os, requests; r=requests.get('https://api.pexels.com/v1/search', headers={'Authorization': os.getenv('PEXELS_API_KEY')}, params={'query':'shoes','per_page':1}, verify=False); print(r.status_code); print(r.text[:500])" 
+
+python data/add_product_images.py 
+                                                                                    
+
+
+
+
+
+
+
+
+
